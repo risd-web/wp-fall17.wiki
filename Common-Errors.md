@@ -13,10 +13,9 @@ Common errors to watch out for when troubleshooting
 * Are your class / id names properly spelled, in the right case?
 
 ## General good practices
-* Make sure you are working with files in the desired folder location
+* Make sure you are working with files in the desired folder location. To move a folders/files, make sure to save and close out of them in Sublime Text first, then reopen after moving the file. (If you keep your file open in Sublime Text and try to save, it will resave in the original location.)
 * Use all lowercase and hyphens instead of spaces when naming files
-* To move a file, make sure to save and close out of Sublime Text first, then reopen after moving the file
 * Use your inspector to study:
-** whether the proper css file is loading
-** what formatting is applied to each element
-** how your browser is reading your html elements
+- whether the proper css file is loading
+- what formatting is applied to each element
+- how your browser is reading your html elements
