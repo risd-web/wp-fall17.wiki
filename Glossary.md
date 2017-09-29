@@ -17,9 +17,24 @@
 * **Block Element:** A block-level element occupies the entire space of its parent element (container), creating a "block." It always starts on a new line and takes up the full width available (stretches out to the left and right as far as it can). You can visualize them as a stack of boxes. (i.e. `<h2>, <p>, <section>, <li>, <div>`)(Opposite of block level elements)
 * **Box Model:** Every element within a document is structured as a rectangular box inside the document layout. The size and spacing around the box can be tweaked using some specific CSS properties such as `width`, `height`, `padding`, `border`, `margin`, `overflow` (depending on whether the element is `inline` or `block`)
 
-* **CSS:** Cascading Style Sheets is a language that controls how webpages look in the browser. A style declaration consists of a selector (the targeted element), a property (what you're styling), and value (how you're styling it) (`p { font-size: 1em; color: blue }`)
-* **Property:** A CSS property is a characteristic whose associated value defines one aspect of how the browser should display the element. (i.e. `color` for the text color)
+* **CSS:** Cascading Style Sheets is a language that controls how webpages look in the browser. A style declaration consists of a selector (the targeted element) `p`, a property (what you're styling) `font-size`, and value (how you're styling it `1em`)
+```css
+p { 
+	font-size: 1em;
+	color: blue;
+}
 
+.news {
+	font-weight: bold;
+}
+
+#intro {
+	font-style: italic;
+}
+```
+
+* **class** Classes allows you to apply a set of styling rules to multiple elements. The CSS class selector matches HTML elements based on the contents of their `class` attribute (`<h1 class="news"> Heading </h1>`). In CSS, you add a period (`.`) before the class name to create a class selector (`.news`). You can appy multiple classes to an element by space-sparating them. (`<h1 class="news special"> Heading </h1>`).
+* **id** IDs allows you to apply a set of styling rules one specific element in the document. The CSS ID selector matches an HTML element based on the contents of the `id` attribute. (`<p id="intro">Intro paragraph</p>`). In CSS, you add a hashtag (`#`) before the class name to create an ID selector (`#intro`) Elements can only have one ID.
 
 Definitions adapted from the [MDN Glossary](https://developer.mozilla.org/en-US/docs/Glossary)
 
