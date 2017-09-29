@@ -33,7 +33,7 @@ p {
 }
 ```
 
-* **class:**: Classes allows you to apply a set of styling rules to multiple elements. The CSS class selector matches HTML elements based on the contents of their `class` attribute (`<h1 class="news"> Heading </h1>`). In CSS, you add a period (`.`) before the class name to create a class selector (i.e. `.news`). You can appy multiple classes to an element by space-sparating them. (`<h1 class="news special"> Heading </h1>`).
+* **class:** Classes allows you to apply a set of styling rules to multiple elements. The CSS class selector matches HTML elements based on the contents of their `class` attribute (`<h1 class="news"> Heading </h1>`). In CSS, you add a period (`.`) before the class name to create a class selector (i.e. `.news`). You can appy multiple classes to an element by space-sparating them. (`<h1 class="news special"> Heading </h1>`).
 
 * **id:** IDs allows you to apply a set of styling rules to one specific element in the document. The CSS ID selector matches an HTML element based on the contents of the `id` attribute. (`<p id="intro">Intro paragraph</p>`). In CSS, you add a hashtag (`#`) before the class name to create an ID selector (i.e. `#intro`). Elements can only have one ID.
 
