@@ -11,6 +11,7 @@
 * [Oliver Laric](http://oliverlaric.com/pixel/oliverlaric.htm)
 * [Typeforce](http://typeforce.com/8/)
 * [CIM:Interfaces](http://interfaces.xyz/)
+* [HTML Output](http://htmloutput.risd.gd/)
 
 ## Studios/Designers/Artists
 * [OkFocus](http://okfoc.us/)
