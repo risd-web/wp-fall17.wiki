@@ -16,12 +16,14 @@ While much of the information is available online, it's always nice to have a ha
 * CSS [inheritance](https://developer.mozilla.org/en-US/docs/Web/CSS/inheritance)
 
 ## General tutorials and reference
+* [Basic Tutorials](https://learn.shayhowe.com/)
+* [CSS Basics](https://thecssworkshop.com/css-basics)
 * Begin with HTML / CSS course at [Codecademy](https://www.codecademy.com/learn/web)
 * Comprehensive documentation and guides: [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web)
-* Quick reference and tutorials: [W3Schools](http://www.w3schools.com/html/html_xhtml.asp)
+* Quick reference and tutorials: [W3Schools](http://www.w3schools.com/html/)
 * Blog on best practices and new technology: [Smashing Magazine ](http://www.smashingmagazine.com/)
 * Other popular tutorials sites: [Tizag](http://www.tizag.com/) [HTMLDog](http://www.htmldog.com/guides/)
-* CSS: [CSS Tricks](http://css-tricks.com/)
+* All sorts of CSS: [CSS Tricks](http://css-tricks.com/)
 * [A List Apart](https://alistapart.com/)
 * [The Big Web Show Podcast](http://5by5.tv/bigwebshow)
 * [Jeffrey Zeldman's blog](http://zeldman.com)
@@ -29,10 +31,9 @@ While much of the information is available online, it's always nice to have a ha
 * [Answers for Young People](https://www.w3.org/People/Berners-Lee/Kids.html#invent) by Tim Berners-Lee
 * Dan Shiffman's Youtube lessons at The Coding Train, such as his [p5.js tutorials] (https://www.youtube.com/user/shiffman/playlists?sort=dd&view=50&shelf_id=14)
 
+
+
 ### Code help
-* [HTMLSchools](http://www.w3schools.com/html/)
-* [CodeAcademy](https://www.codecademy.com/)
-* [CSS Basics](https://thecssworkshop.com/css-basics)
 * [Responsive previewer](https://design.google.com/articles/introducing-resizer/)
 * [Working with SVG](https://github.com/blog/2112-delivering-octicons-with-svg)
 * [What goes in your head](https://github.com/joshbuchea/HEAD)
@@ -55,7 +56,7 @@ While much of the information is available online, it's always nice to have a ha
 * [Firebug](http://getfirebug.com/) : a web development and debugging extension for Firefox
 * [W3.org HTML validator](http://validator.w3.org/#validate_by_upload)
 * [CSS Validator](http://jigsaw.w3.org/css-validator/)
-* [CSS Preprocessors] (https://www.sitepoint.com/6-current-options-css-preprocessors/)
+* [CSS Preprocessors](https://www.sitepoint.com/6-current-options-css-preprocessors/)
 
 ## Site starting points
 * [Start Here](http://wp15.risd.gd/wp-content/uploads/2015/03/starting_point.zip)
