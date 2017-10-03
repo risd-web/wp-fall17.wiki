@@ -5,6 +5,8 @@
 * [GoDaddy](https://www.godaddy.com/)
 * Check prices and availability at [Domcomp](https://www.domcomp.com/)
 
+P.S.: a story about [keeping your domain name.](http://therealjonas.com/)
+
 ## Hosting Providers
 * [Dreamhost](https://www.dreamhost.com/hosting/shared/)
 * [Bluehost](http://www.bluehost.com/)
