@@ -12,6 +12,7 @@
 * [Typeforce](http://typeforce.com/8/)
 * [CIM:Interfaces](http://interfaces.xyz/)
 * [HTML Output](http://htmloutput.risd.gd/)
+* [Your World of Text](http://www.yourworldoftext.com/)
 
 ## Studios/Designers/Artists
 * [OkFocus](http://okfoc.us/)
