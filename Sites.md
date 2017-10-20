@@ -9,6 +9,7 @@
 * [The Johnny Cash Project](http://www.thejohnnycashproject.com/) (Chris Milk, Aaron Koblin)
 * [Indirect Flights](http://www.indirect.flights/) (Joe Hamilton)
 * [Oliver Laric](http://oliverlaric.com/pixel/oliverlaric.htm)
+* [Greta Thorkels](http://gretathorkels.net/index.html)
 * [Typeforce](http://typeforce.com/8/)
 * [CIM:Interfaces](http://interfaces.xyz/)
 * [HTML Output](http://htmloutput.risd.gd/)
