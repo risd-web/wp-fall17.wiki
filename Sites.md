@@ -28,6 +28,7 @@
 * [Alexandra Gorczynski](http://alexandragorczynski.com/web-works/)
 * [Olia Lialina](http://art.teleportacia.org/)
 * [Jodi.org](www.jodi.org)
+* [David Pfifferling](http://davidpfifferling.de/)
 * [Dina Kelberman](http://dinakelberman.com/imgoogle/imgoogle.html)
 * [Penelope Umbrico](http://www.penelopeumbrico.net/)
 * [Dennis Cooper](http://www.kiddiepunk.com/zacshauntedhouse/)
