@@ -108,7 +108,7 @@ While much of the information is available online, it's always nice to have a ha
 
 
 ## Media Queries & Responsive design
-* [Responsive Design Media Queries](http://www.ugurus.com/responsive-design-media-queries)
+* [Responsive Design Basics](https://developers.google.com/web/fundamentals/design-and-ux/responsive/)
 * [7 Habits of Highly Effective Media Queries](http://bradfrostweb.com/blog/post/7-habits-of-highly-effective-media-queries/)
 * [mediaqueri.es](http://mediaqueri.es/): a collection of examples
 * [Favicons](http://realfavicongenerator.net/) for all devices
