@@ -14,7 +14,7 @@
 * [CIM:Interfaces](http://interfaces.xyz/)
 * [HTML Output](http://htmloutput.risd.gd/)
 * [Wattis Institute](http://www.wattis.org/)
-* [Your World of Text](http://www.yourworldoftext.com/)
+* [Poetic Computation](http://poeticcomputation.info/)
 * [Welcome.js](http://booktwo.org/notebook/welcome-js/) (James Bridle)
 
 ## Studios/Designers/Artists
