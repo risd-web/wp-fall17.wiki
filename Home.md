@@ -45,6 +45,8 @@ While much of the information is available online, it's always nice to have a ha
 ### CSS layouts / grids
 * A guide to [centering things](https://css-tricks.com/centering-css-complete-guide/)
 * [Layout tutorials](http://learnlayout.com/)
+* [CSS Garden](http://cssgridgarden.com/) for CSS Grid
+* [Flexbox Froggy](http://flexboxfroggy.com/) for Flexbox
 * [Float tutorials](http://css.maxdesign.com.au/floatutorial/index.htm)
 * Smashing Magazine Articles: [Fixed vs. Fluid. vs. Elastic Layouts](http://www.smashingmagazine.com/2009/06/fixed-vs-fluid-vs-elastic-layout-whats-the-right-one-for-you/) | [Designing With Grid-Based Approach](http://www.smashingmagazine.com/2007/04/designing-with-grid-based-approach/) (a bit old from 2007, but includes a comprehensive list of tutorials and references)
 * CSS Tricks [Simple Grid Approach](http://css-tricks.com/dont-overthink-it-grids/)
